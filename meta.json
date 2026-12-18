@@ -1,0 +1,8 @@
+{
+  "guid": "com.necoarc1.q4ddronecamera",
+  "name": "Q-4D Drone Camera Realism",
+  "author": "necoarc1",
+  "version": "1.0.0",
+  "description": "Adds realistic EO/IR drone camera effects, 360-degree gimbal rotation, dynamic datalink signal degradation, and camera servo audio to the vanilla Q-4D Hammerhead.",
+  "game_version": "0.35"
+}
